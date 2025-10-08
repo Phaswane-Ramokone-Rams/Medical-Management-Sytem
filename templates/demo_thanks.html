@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="alert alert-success">
+  Thanks {{ name or 'there' }} — your demo request has been recorded.
+</div>
+<p>We’ll contact you at <strong>{{ email }}</strong> soon.</p>
+<a class="btn btn-primary" href="{{ url_for('public_home') }}">Back to Home</a>
+{% endblock %}

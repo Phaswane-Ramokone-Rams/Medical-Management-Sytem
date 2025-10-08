@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="p-5 mb-4 bg-primary text-white rounded-3">
+  <div class="container py-5">
+    <h1 class="display-5 fw-bold">RM PracticeOS</h1>
+    <p class="col-md-8 fs-5">Complete medical practice management—simple, secure, and fast. Unify front desk, clinical notes, billing, and reporting in one web app built by RM‑TECH for South African practices.</p>
+    <a class="btn btn-light btn-lg" href="{{ url_for('demo_request') }}">Request a Demo</a>
+    <a class="btn btn-outline-light btn-lg" href="{{ url_for('login') }}">Sign in</a>
+  </div>
+</div>
+
+<h3 class="mb-3">Who we serve</h3>
+<p>General Practitioners • Specialists • Dental • Allied Health • Group Practices • Labs & Radiology • Hospitals • Medical Bureaux</p>
+
+<div class="row g-3 mt-1">
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5>Web-Based & Anywhere Access</h5>
+        <p>Secure, cloud-hosted access on desktop, tablet, or mobile. Automatic backups and updates.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5>Easy to Use</h5>
+        <p>Quick patient capture, one-click billing, clean diary views, and smart defaults that reduce admin.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5>Paperless by Design</h5>
+        <p>Digital intake, e-consent, a document manager, and paperless statements.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

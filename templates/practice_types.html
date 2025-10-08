@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-3">Practice Types</h2>
+<p class="text-muted">Built for every practice, configurable to yours. Clinical templates, billing rules, and diary styles adapt to your workflow.</p>
+<div class="row row-cols-1 row-cols-md-2 g-3">
+  {% for title, desc in types %}
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">{{ title }}</h5>
+        <p class="card-text">{{ desc }}</p>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

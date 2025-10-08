@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-3">Features</h2>
+<input class="form-control mb-3" placeholder="Search features..." oninput="filterFeatures(this.value)"/>
+<div id="features" class="row row-cols-1 row-cols-md-2 g-3">
+  {% for cat, items in features.items() %}
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">{{ cat }}</h5>
+        <ul class="mb-0">
+          {% for it in items %}<li class="feature-item">{{ it }}</li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+<script>
+function filterFeatures(q){
+  q = q.toLowerCase();
+  document.querySelectorAll('#features .feature-item').forEach(el=>{
+    el.style.display = el.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+</script>
+{% endblock %}

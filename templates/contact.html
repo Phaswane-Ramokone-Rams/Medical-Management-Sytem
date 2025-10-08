@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-3">Contact Us</h2>
+<div class="row g-4">
+  <div class="col-md-6">
+    <form method="post" action="{{ url_for('demo_request') }}">
+      <div class="mb-3">
+        <label class="form-label">Your Name</label>
+        <input name="name" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input name="email" type="email" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Phone</label>
+        <input name="phone" class="form-control">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea name="message" class="form-control" rows="4" required></textarea>
+      </div>
+      <button class="btn btn-primary">Send / Request a Demo</button>
+      <p class="text-muted small mt-2">We’ll get back to you within one business day.</p>
+    </form>
+  </div>
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <h5>Head Office (Gauteng)</h5>
+        <p>RM PracticeOS (by RM‑TECH)<br>Johannesburg & Polokwane operations</p>
+        <p><strong>Phone:</strong> 069 755 3612 / 081 815 8294<br>
+        <strong>Email:</strong> <a href="mailto:info@rm-tech.site">info@rm-tech.site</a><br>
+        <strong>Support:</strong> <a href="mailto:support@rm-tech.site">support@rm-tech.site</a><br>
+        <strong>Web:</strong> <a href="https://rm-tech.site" target="_blank">rm-tech.site</a><br>
+        <strong>Hours:</strong> Mon–Fri 08:00–16:30</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
